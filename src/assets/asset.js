@@ -6,7 +6,12 @@ import paashuu from './pexels-paashuu-16052837.jpg'
 import rrc from './pexels-svjae-3894079.jpg'
 import rrcb from './Rolls-Royce-Cullinan.jpg'
 import logo from './logo.jpg'
+import logom from './logo-mer.jpg'
+import logomd from './logoMB.jpg'
 import log from './log.jpg'
+import jetour from './Jetour-Logo.png'
+import jetourw from './logoJB.png'
+
 
 
 
@@ -19,7 +24,11 @@ export const assets = {
     rrc,
     rrcb,
     logo,
-    log
+    log,
+    jetour,
+    logom,
+    jetourw,
+    logomd
 }
 
 

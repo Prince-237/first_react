@@ -21,10 +21,17 @@ const Navbar = () => {
         }
     }, [show])
 
+
     return (
         <div className="absolute top-0 left-0 w-full z-10">
             <div className='container mx-auto flex justify-between items-center py-4 px-6 md:px-20 lg:px-32 bg-transparent'>
-                <img src={assets.rrcb} alt="" className='img' />
+                <div className="w-24 h-16 flex items-center justify-center">
+                    <img
+                        src={assets.jetour}
+                        alt="Logo"
+                        className="h-full w-auto object-contain animate-fade"
+                    />
+                </div>
                 <ul className='hidden md:flex gap-7 text-white'>
                     <a href="#header" className='cursor-pointer hover:text-gray-400'>Home</a>
                     <a href="#about" className='cursor-pointer hover:text-gray-400'>About</a>
